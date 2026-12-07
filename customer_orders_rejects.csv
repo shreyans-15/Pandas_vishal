@@ -1,0 +1,9 @@
+order_id,customer_id,customer_name,email,order_date,product_category,quantity,unit_price,state,rejection_reason
+ORD1003,C1003,David Lee,david.lee@email,2024-03-10,Electronics,3,5000,Tamil Nadu,Invalid Email
+ORD1004,C1004,Sarah Brown,sarah.brown@email.com,2024-14-01,Books,4,500,Delhi,Invalid Date
+ORD1005,C1005,Michael Davis,michael.davis@email.com,2024-04-18,,2,1200,Maharashtra,Null Product Category
+ORD1007,C1007,Robert Taylor,robert.taylor@email.com,2024-06-25,Toys,-2,1500,Gujarat,Invalid Quantity
+ORD1008,C1008,Jessica Anderson,jessica.anderson@email.com,2024-07-12,Furniture,2,ABC,Kerala,Invalid Unit Price
+ORD1010,C1010,Jennifer Martin,jennifer.martin@email.com,2024-09-08,Books,3,700,,Missing State
+ORD1012,C1012,Amanda White,amanda.white@email.com,2024-11-10,Furniture,1,18000,Karnataka,Duplicate Order ID
+ORD1014,C1014,Lisa Harris,,2024-12-05,Books,5,450,Tamil Nadu,Invalid Email

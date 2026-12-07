@@ -1,0 +1,21 @@
+manager_id,manager_name,department,city,salary_inr
+M001,Amit Sharma,IT,Pune,85000
+M002,Priya Nair,HR,Bengaluru,88500
+M003,Rahul Mehta,Finance,Kolkata,92000
+M004,Neha Kapoor,Sales,Mumbai,95500
+M005,Vikram Singh,Operations,Hyderabad,99000
+M006,Anjali Rao,IT,Jaipur,102500
+M007,Karan Shah,HR,Delhi,106000
+M008,Sneha Iyer,Finance,Chennai,109500
+M009,Rohit Verma,Sales,Pune,113000
+M010,Pooja Gupta,Operations,Bengaluru,116500
+M011,Arjun Patel,IT,Kolkata,120000
+M012,Meera Joshi,HR,Mumbai,123500
+M013,Nikhil Das,Finance,Hyderabad,127000
+M014,Ritu Malhotra,Sales,Jaipur,130500
+M015,Sanjay Kulkarni,Operations,Delhi,134000
+M016,Kavita Menon,IT,Chennai,137500
+M017,Dev Bansal,HR,Pune,141000
+M018,Isha Sethi,Finance,Bengaluru,144500
+M019,Manish Yadav,Sales,Kolkata,148000
+M020,Tanya Bose,Operations,Mumbai,151500

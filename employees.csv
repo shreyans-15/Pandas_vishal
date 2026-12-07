@@ -1,0 +1,21 @@
+emp_id,employee_name,department,city,manager_id,salary_inr
+E001,Aarav Kumar,IT,Delhi,M001,32000
+E002,Diya Shah,Finance,Jaipur,M008,33750
+E003,Aditya Jain,Operations,Hyderabad,M015,35500
+E004,Sara Khan,HR,Mumbai,M002,37250
+E005,Rohan Gupta,Sales,Kolkata,M009,39000
+E006,Ananya Das,IT,Bengaluru,M016,40750
+E007,Kabir Sinha,Finance,Pune,M003,42500
+E008,Ishita Rao,Operations,Chennai,M010,44250
+E009,Varun Nair,HR,Delhi,M017,46000
+E010,Simran Kaur,Sales,Jaipur,M004,47750
+E011,Yash Patel,IT,Hyderabad,M011,49500
+E012,Nisha Verma,Finance,Mumbai,M018,51250
+E013,Harsh Mehta,Operations,Kolkata,M005,53000
+E014,Tara Kapoor,HR,Bengaluru,M012,54750
+E015,Om Prakash,Sales,Pune,M019,56500
+E016,Riya Sen,IT,Chennai,M006,58250
+E017,Akash Singh,Finance,Delhi,M013,60000
+E018,Maya Iyer,Operations,Jaipur,M020,61750
+E019,Sahil Bansal,HR,Hyderabad,M007,63500
+E020,Pallavi Joshi,Sales,Mumbai,M014,65250
