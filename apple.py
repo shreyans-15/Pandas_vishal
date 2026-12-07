@@ -271,8 +271,6 @@ engine = create_engine(
 )
  
  
-# STEP 11: CREATE MYSQL TABLE
- 
 create_table_query = """
  
 CREATE TABLE IF NOT EXISTS customer_orders (
